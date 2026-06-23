@@ -470,8 +470,3 @@ http://localhost:5173/super-admin/login
 
 **Yuvas Pravin**
 
-React Developer | Full Stack Developer
-
----
-
-**Thank you for reviewing this assignment.**
